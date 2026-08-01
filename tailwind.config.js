@@ -1,19 +1,17 @@
 /** @type {import('tailwindcss').Config} */
 module.exports = {
-  content: ["./app/**/*.{js,ts,jsx,tsx}"],
+  content: [
+    './pages/**/*.{js,ts,jsx,tsx,mdx}',
+    './components/**/*.{js,ts,jsx,tsx,mdx}',
+    './app/**/*.{js,ts,jsx,tsx,mdx}',
+  ],
   theme: {
     extend: {
       colors: {
-        levien: {
-          charcoal: '#27251F',
-          green: '#00704A',
-          dark: '#1A1815'
-        }
+        'levien-charcoal': '#27251F',
+        'levien-green': '#00704A',
+        'levien-dark': '#1a1915',
       },
-      fontFamily: {
-        heading: ['Abril Fatface', 'serif'],
-        body: ['Montserrat', 'sans-serif'],
-      }
     },
   },
   plugins: [],
